@@ -1,5 +1,5 @@
 # neuroGaurd
-NeuroGaurd  open-source cognitive content filtering for healthier digital consumption  overview:  A browser extension and analysis engine designed to evaluate and filter online video content — starting with YouTube — based on cognitive quality rather than just explicit content.  
+“NeuroGuard uses progressive filtering instead of hard blocking to encourage healthier digital habits without causing resistance.” A browser extension and analysis engine designed to evaluate and filter online video content — starting with YouTube — based on cognitive quality rather than just explicit content.  
 🚨 The Problem
 
 Platforms like YouTube Kids filter explicit content — but they do not measure:
